@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruslan Toshmahmatov</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+
+body{
+font-family:'Poppins',sans-serif;
+color:white;
+background:black;
+overflow-x:hidden;
+}
+
+/* ===== 3D BLACK HOLE ===== */
+.blackhole-wrapper{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:1000px;
+height:1000px;
+z-index:-3;
+pointer-events:none;
+transition:transform 0.2s ease-out;
+}
+
+.blackhole{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:50%;
+background:conic-gradient(from 0deg,#000,purple,blue,cyan,purple,#000);
+filter:blur(130px);
+animation:rotateBH 10s linear infinite;
+}
+
+.blackhole-core{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:450px;
+height:450px;
+background:radial-gradient(circle,black 60%,transparent 80%);
+border-radius:50%;
+}
+
+@keyframes rotateBH{
+from{transform:rotate(0deg);}
+to{transform:rotate(360deg);}
+}
+
+/* ===== HERO ===== */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero img{
+width:240px;
+height:240px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 0 40px orange;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:42px;
+text-shadow:0 0 20px cyan;
+margin-bottom:20px;
+}
+
+.scroll-btn{
+padding:12px 28px;
+background:cyan;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* ===== SECOND PAGE ===== */
+.container{
+min-height:100vh;
+padding:60px 20px;
+max-width:900px;
+margin:auto;
+background:rgba(0,0,0,0.75);
+border-radius:25px;
+box-shadow:0 0 40px cyan;
+}
+
+.section{
+margin-top:25px;
+padding:15px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.section:hover{
+background:rgba(255,255,255,0.05);
+transform:translateY(-5px);
+}
+
+ul{padding-left:20px;}
+
+.skill-bar{
+background:#222;
+border-radius:20px;
+overflow:hidden;
+margin:8px 0;
+}
+
+.skill-fill{
+height:12px;
+background:linear-gradient(90deg,cyan,blue);
+border-radius:20px;
+}
+
+.social a{
+display:block;
+margin:8px 0;
+padding:10px;
+background:cyan;
+color:black;
+border-radius:20px;
+text-align:center;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="blackhole-wrapper" id="blackhole">
+    <div class="blackhole"></div>
+    <div class="blackhole-core"></div>
+</div>
+
+<!-- ===== 1-VAROQ ===== -->
+<section class="hero">
+    <img src="https://i.ibb.co/Ldrf7dCW/IMG-20260222-WA0003.jpg" alt="Ruslan">
+    <h1>Salom, men Ruslanman 👋</h1>
+    <a href="#about" class="scroll-btn">⬇ Ma’lumotlar</a>
+</section>
+
+<!-- ===== 2-VAROQ ===== -->
+<section id="about" class="container">
+
+<div class="section">
+<h3>👨‍💻 Men haqimda</h3>
+<p>
+2006-yil 12-dekabrda tug‘ilganman.
+Mirzo Ulug‘bek nomidagi O‘zbekiston Milliy universitetida grant asosida tahsil olaman.
+Muhandislik va dasturlash yo‘nalishida rivojlanmoqdaman.
+</p>
+</div>
+
+<div class="section">
+<h3>📍 Tug‘ilgan joy</h3>
+<p>Qashqadaryo viloyati, Dehqonobod tumani, Gumbuloq qishlog‘i</p>
+</div>
+
+<div class="section">
+<h3>🎓 Ta’lim</h3>
+<p>20-maktab | 104-maktab | 77-DMUI</p>
+<p>Mirzo Ulug‘bek nomidagi O‘zbekiston Milliy universitet</p>
+<p>2504-guruh | 1/4-kurs</p>
+<p><strong>💎 Grant asosida</strong></p>
+</div>
+
+<div class="section">
+<h3>📜 Sertifikatlar</h3>
+
+<p>Fizika (C+)</p>
+<div class="skill-bar">
+  <div class="skill-fill" style="width:75%"></div>
+</div>
+
+<p>Matematika (C)</p>
+<div class="skill-bar">
+  <div class="skill-fill" style="width:65%"></div>
+</div>
+
+</div>
+
+<div class="section">
+<h3>💪 Jismoniy holatim</h3>
+<ul>
+<li>📏 Bo‘y: 175 sm</li>
+<li>⚖ Vazn: 68 kg</li>
+<li>⚽ Futbol o‘ynayman</li>
+<li>🔥 Sog‘lom turmush tarzi</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>🎬 Sevimli filmlar</h3>
+<ul>
+<li>🌌 Interstellar</li>
+<li>🦸‍♂ Marvel</li>
+<li>🚀 Kosmik filmlar</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>⚽ Qiziqishlar</h3>
+<ul>
+<li>⚽ Futbol</li>
+<li>💻 Dasturlash</li>
+<li>📚 Kitob o‘qish</li>
+<li>🌍 Til o‘rganish</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>📞 Bog‘lanish</h3>
+<p>📱 <a href="tel:+998955591206" style="color:cyan;">+998 95 559 12 06</a></p>
+<p>📧 <a href="mailto:ruslantoshmahmatov06@gmail.com" style="color:cyan;">
+ruslantoshmahmatov06@gmail.com</a></p>
+</div>
+
+<div class="section social">
+<h3>🌐 Ijtimoiy tarmoqlar</h3>
+<a href="https://www.instagram.com/_toshmahmatov_rw" target="_blank">Instagram</a>
+<a href="https://t.me/ruslanchik_06" target="_blank">Telegram 1</a>
+<a href="https://t.me/ruslan_toshmahmatov" target="_blank">Telegram 2</a>
+<a href="https://t.me/The_Toshmahmatov" target="_blank">Telegram Kanal</a>
+<a href="https://tiktok.com/@ruslan_toshmahmatov" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@Ruslan_jigar" target="_blank">YouTube</a>
+</div>
+
+</section>
+
+<script>
+const blackhole = document.getElementById("blackhole");
+document.addEventListener("mousemove", function(e){
+    const x = (window.innerWidth/2 - e.clientX) / 25;
+    const y = (window.innerHeight/2 - e.clientY) / 25;
+    blackhole.style.transform =
+        `translate(calc(-50% - ${x}px), calc(-50% - ${y}px))`;
+});
+</script>
+
+</body>
+</html>
